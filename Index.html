@@ -1,0 +1,62 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>GPS Tracker</title>
+
+<link rel="stylesheet" href="style.css">
+
+<link rel="stylesheet"
+href="https://unpkg.com/leaflet@1.9.4/dist/leaflet.css"/>
+
+<script src="https://unpkg.com/leaflet@1.9.4/dist/leaflet.js"></script>
+
+</head>
+
+<body>
+
+<header>
+<h1>GPS Tracker</h1>
+</header>
+
+<div class="container">
+
+<div id="map"></div>
+
+<div class="info">
+
+<h2>Current Location</h2>
+
+<p><b>Latitude:</b> <span id="lat">0.000000</span></p>
+
+<p><b>Longitude:</b> <span id="lng">0.000000</span></p>
+
+<p><b>Status:</b> <span id="status">Waiting...</span></p>
+
+</div>
+
+<div class="buttons">
+
+<button id="liveBtn">
+Start Live Tracking
+</button>
+
+<button id="lockBtn">
+Lock Location
+</button>
+
+<button id="cameraBtn">
+Open Camera
+</button>
+
+</div>
+
+<video id="camera" autoplay playsinline></video>
+
+</div>
+
+<script src="script.js"></script>
+
+</body>
+</html>
